@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urabá Ring #1 - 07 Diciembre 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <script src="script.js" defer></script>
+    <div class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <img src="flayer.jpg" alt="Urabá Ring #1" class="hero-logo-mobile">
+            <h1>URABÁ RING <span class="highlight">#1</span></h1>
+            <div class="event-date">07 DICIEMBRE 2025</div>
+            <div class="tagline">¡El evento de boxeo más esperado en Urabá!</div>
+            <div class="hero-buttons">
+                <a href="#" class="cta-button hero-cta" id="comprar-boletas-btn">COMPRAR BOLETAS</a>
+                <a href="#event-info" class="info-button">MÁS INFORMACIÓN</a>
+            </div>
+        </div>
+    </div>
+
+    <section id="event-info" class="event-info">
+        <div class="container">
+            <h2>INFORMACIÓN DEL EVENTO</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="icon">📅</div>
+                    <h3>FECHA</h3>
+                    <p>07 de Diciembre, 2025</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">📍</div>
+                    <h3>LUGAR</h3>
+                    <p>Estadio Municipal de Carepa</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🥊</div>
+                    <h3>PARTICIPANTES</h3>
+                    <p>Troy Valoy, Alejo Fit, Alejandra Cano y más</p>
+                </div>
+            </div>
+
+            <div class="presenters">
+                <h3>PRESENTADORAS</h3>
+                <p>Disfruta de este increíble evento con nuestras presentadoras exclusivas</p>
+                <div class="presenters-grid">
+                    <div class="presenter-card">
+                        <div class="presenter-img p1"></div>
+                        <h4>BREIDI ROMAÑA</h4>
+                    </div>
+                    <div class="presenter-card">
+                        <div class="presenter-img p2"></div>
+                        <h4>KATHE DIAZ</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="description">
+                <p>No te pierdas la primera edición de URABÁ RING, el evento que reúne a los mejores exponentes del boxeo en un espectáculo sin precedentes. Una noche llena de adrenalina, combates emocionantes y entretenimiento de primer nivel.</p>
+                <div class="chercha-highlight">
+                    <p>Evento organizado por <span class="chercha-name">CHERCHA</span></p>
+                    <a href="https://www.facebook.com/profile.php?id=61580215138621" target="_blank" class="chercha-button"><i class="fab fa-facebook-f"></i> SEGUIR A CHERCHA</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="fighters">
+        <div class="container">
+            <h2>PARTICIPANTES</h2>
+            <div class="fighters-list">
+                <p>TROY VALOY / ALEJO FIT / ALEJANDRA CANO / ESTEFANIA HIGUITA / PIERRE / CAMILO REINA / KATHE DIAZ / MARYA / KAROL DUQUE / LEIDY ESCOBAR / JULIANA BUILES / LA MARO / LA BRENDA / ALEJA / LA TOTI</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>¡ASEGURA TU LUGAR!</h2>
+            <p>Las entradas están disponibles por tiempo limitado</p>
+            <a href="#" class="cta-button" id="comprar-boletas-btn2">COMPRAR BOLETAS AHORA</a>
+            <p class="cta-note">¡No te quedes sin tu entrada para el evento del año!</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Urabá Ring. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">Instagram</a>
+                <a href="https://www.facebook.com/profile.php?id=61580215138621" target="_blank" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Compra de Boletas -->
+    <div id="modal-boletas" class="modal">
+        <div class="modal-content animate__animated animate__fadeIn">
+            <span class="close-modal">&times;</span>
+            <h2>COMPRA TUS BOLETAS</h2>
+            <p class="modal-subtitle">Selecciona la opción que prefieras</p>
+            
+            <div class="tickets-container">
+                <div class="ticket-option vip">
+                    <div class="ticket-header">
+                        <h3>VIP</h3>
+                        <div class="ticket-price">$300.000</div>
+                    </div>
+                    <div class="ticket-body">
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> 7 personas</li>
+                            <li><i class="fas fa-check"></i> 1 litro de Ron de Caldas</li>
+                            <li><i class="fas fa-check"></i> Mejor ubicación</li>
+                            <li><i class="fas fa-check"></i> Servicio preferencial</li>
+                        </ul>
+                        <a href="#" class="ticket-button" data-tipo="VIP" data-precio="300000">SELECCIONAR</a>
+                    </div>
+                </div>
+                
+                <div class="ticket-option palco">
+                    <div class="ticket-header">
+                        <h3>PALCO</h3>
+                        <div class="ticket-price">$250.000</div>
+                    </div>
+                    <div class="ticket-body">
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> 7 personas</li>
+                            <li><i class="fas fa-check"></i> 1 litro de Ron de Caldas</li>
+                            <li><i class="fas fa-check"></i> Buena ubicación</li>
+                            <li><i class="fas fa-check"></i> Área exclusiva</li>
+                        </ul>
+                        <a href="#" class="ticket-button" data-tipo="PALCO" data-precio="250000">SELECCIONAR</a>
+                    </div>
+                </div>
+                
+                <div class="ticket-option general">
+                    <div class="ticket-header">
+                        <h3>GENERAL</h3>
+                        <div class="ticket-price">$15.000</div>
+                    </div>
+                    <div class="ticket-body">
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> 1 persona</li>
+                            <li><i class="fas fa-check"></i> Acceso a gradas</li>
+                            <li><i class="fas fa-check"></i> Disfruta del evento</li>
+                            <li><i class="fas fa-check"></i> Ambiente único</li>
+                        </ul>
+                        <a href="#" class="ticket-button" data-tipo="GENERAL" data-precio="15000">SELECCIONAR</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="ticket-note">
+                <p><i class="fas fa-info-circle"></i> Para VIP y PALCO también puedes elegir 7 granizados en lugar del aguardiente.</p>
+                <p><i class="fas fa-info-circle"></i> Para más información contacta al organizador.</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal de Formulario de Compra -->
+    <div id="modal-formulario" class="modal">
+        <div class="modal-content animate__animated animate__fadeIn">
+            <span class="close-modal-form">&times;</span>
+            <h2 id="form-title">COMPLETA TU COMPRA</h2>
+            <p class="modal-subtitle" id="form-subtitle">Ingresa tus datos para reservar tus boletas</p>
+            
+            <form id="compra-form" class="compra-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ingresa tu nombre completo">
+                </div>
+                
+                <div class="form-group">
+                    <label for="cedula">Número de cédula</label>
+                    <input type="text" id="cedula" name="cedula" required placeholder="Ingresa tu número de cédula">
+                </div>
+                
+                <div class="form-group">
+                    <label for="telefono">Número de teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" required placeholder="Ingresa tu número de teléfono">
+                </div>
+                
+                <div class="form-group">
+                    <label for="edad">Edad</label>
+                    <input type="number" id="edad" name="edad" min="18" max="99" required placeholder="Ingresa tu edad">
+                </div>
+                
+                <div class="form-group">
+                    <label for="cantidad">Cantidad de boletas</label>
+                    <div class="quantity-selector">
+                        <button type="button" class="quantity-btn minus-btn">-</button>
+                        <input type="number" id="cantidad" name="cantidad" min="1" max="10" value="1" readonly>
+                        <button type="button" class="quantity-btn plus-btn">+</button>
+                    </div>
+                </div>
+                
+                <div class="form-group bebida-option" id="bebida-option">
+                    <label>Preferencia de bebida</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="bebida" value="Aguardiente" checked> Ron de Caldas
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="bebida" value="Granizados"> Granizados
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="form-summary">
+                    <div class="summary-row">
+                        <span>Tipo de boleta:</span>
+                        <span id="resumen-tipo" class="summary-value">-</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Precio unitario:</span>
+                        <span id="resumen-precio" class="summary-value">-</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Cantidad:</span>
+                        <span id="resumen-cantidad" class="summary-value">1</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span>Total a pagar:</span>
+                        <span id="resumen-total" class="summary-value">-</span>
+                    </div>
+                </div>
+                
+                <button type="button" id="comprar-whatsapp" class="whatsapp-button">
+                    <i class="fab fa-whatsapp"></i> RESERVAR POR WHATSAPP
+                </button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
